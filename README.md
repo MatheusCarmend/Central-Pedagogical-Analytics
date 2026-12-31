@@ -39,6 +39,18 @@ Mais detalhes:
 - [Escopo e limitações](docs/escopo-e-limitacoes.md)
 - [Qualidade dos dados](docs/qualidade-dos-dados.md)
 
-## Status
+## Power BI Dashboard
 
-A etapa de exploração, auditoria e consultas SQL está documentada. A parte de Power BI será desenvolvida posteriormente.
+O projeto também conta com um dashboard desenvolvido no Power BI, conectado ao banco de dados SQL Server, com o objetivo de facilitar a visualização e análise das informações pedagógicas.
+
+O dashboard está organizado em quatro páginas:
+
+- **Visão Geral:** apresenta os principais indicadores do projeto.
+- **Análise de Professores:** permite acompanhar observações, avaliações e acompanhamentos por professor.
+- **Análise de Alunos e Turmas:** apresenta informações sobre alunos, turmas, novos alunos e distribuição por segmento.
+- **Acompanhamento Pedagógico:** reúne informações sobre avaliações, acompanhamentos e planos de ação.
+
+Os arquivos do dashboard estão disponíveis na pasta `04_PowerBI`:
+
+- `Central_Pedagogical_Analytics.pbit` — modelo do relatório Power BI.
+- `Central_Pedagogical_Analytics.pdf` — versão em PDF para visualização do dashboard.
